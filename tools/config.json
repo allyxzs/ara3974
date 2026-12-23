@@ -1,0 +1,33 @@
+{
+ "n": 3974,
+ "name": "Freelance Cash Flow Guide",
+ "function": "interactive guide to freelance cash flow with worked examples, common traps and frequently asked questions",
+ "palette": "#c4b5fd",
+ "layout": "bench",
+ "port": 39740,
+ "defaults": [
+  1000.0,
+  0.58,
+  12.0,
+  10.0
+ ],
+ "result": [
+  1071.86,
+  71.86,
+  120.0,
+  1069.6
+ ],
+ "inputs": [
+  "Worked example amount",
+  "Monthly rate in the example (%)",
+  "Months in the example",
+  "Monthly fee in the example"
+ ],
+ "outputs": [
+  "Example final amount (compound)",
+  "Interest part of the example",
+  "Fees over the example",
+  "Simple-interest comparison"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"12\" y=\"34\" width=\"96\" height=\"52\" rx=\"8\" fill=\"none\" stroke=\"#c4b5fd\" stroke-width=\"7\"/><path d=\"M26 34 V86 M40 34 V86 M54 34 V86 M68 34 V86 M82 34 V86 M96 34 V86\" stroke=\"#c4b5fd\" stroke-width=\"4\"/><rect x=\"54\" y=\"34\" width=\"14\" height=\"52\" fill=\"#c4b5fd\" opacity=\".85\"/></svg>"
+}
