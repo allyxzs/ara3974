@@ -1,0 +1,10 @@
+name: ara3974
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Freelance Cash Flow Guide — interactive guide to freelance cash flow with worked examples, common traps and frequently asked questions (ARA 3974, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3974:
+    main: src/main.cr
